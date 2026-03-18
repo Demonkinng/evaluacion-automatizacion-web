@@ -16,16 +16,14 @@ public class TiendaStepDef {
 
     @Given("estoy en la página de la tienda")
     public void estoyEnLaPáginaDeLaTienda() {
-//        driver.get("https://qalab.bensg.com/store/es/iniciar-sesion");
-//        screenShot();
-        System.out.println("pass");
+        driver.get("https://qalab.bensg.com/store/es/iniciar-sesion");
+        screenShot();
     }
 
     @And("me logueo con mi usuario {string} y clave {string}")
     public void meLogueoConMiUsuarioUsuarioYClaveClave(String usuario, String clave) {
-//        loginSteps.ingresoUsuarioYClave(usuario, clave);
-//        screenShot();
-        System.out.println("pass");
+        loginSteps.ingresoUsuarioYClave(usuario, clave);
+        screenShot();
     }
 
     @When("navego a la categoria <categoria> y subcategoria <subcategoria>")
